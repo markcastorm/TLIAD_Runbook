@@ -1,0 +1,326 @@
+i believe its a new dawn new begining its a new run book  howp you have gon through the previous code see how good it its and its architecture 
+(D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\config.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\extractor.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\file_generator.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\main.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\orchestrator.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\scraper.py"
+"D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\README.md")
+) analyze the scripts weel we gona use the architecture  
+but here are some aditional important instructions(D:\Projects\SIMBA-RUNBOOKS\Runbook_RELPRCLVLINDX\Project_information\PIPELINE_PROMPT.md)
+
+now weare getting started on a new runnbook(D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\TLIAD_Runbook.xlsx) its excel file you can use a script to read excell files since you cant read excel files
+Here is the csv version (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\TLIAD_DATA_20230605 - Sheet1.csv) of the manual data
+HEre is the xlsx version (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\TLIAD_DATA_20230605.xlsx)
+Meta  file learn from the other code youcan create one
+
+analyze them first before we started 
+thistime we will  have the config.py  add the necessary collumns mapinng since the sub headers and headers in the manual data will be exactly the way they are to every output and in the exact arrangemen  since they are absolute unless other wise
+remember they are absolute so store them in the config .py
+(D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\TLIAD_DATA_20230605 - Sheet1.csv)  analyze these files verry keenly they are verry important  lets get started
+
+lets first start with the scraper.py 
+we need to  visit this link using selenium stealth ensure we mimic human clicks   and winreg too ensure it works for linux too other wise if it cant dont use it also ensure also works for headles true too
+lets visit this link
+(https://www.tii.org.tw/tii/english/actuarial/ins3/)
+
+so new runbook no shit  well we are here let me start of i have created the master file (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Master data\Master_TLIAD_DATA.csv) we will be updating this as ussual remember the output needs to have the 2 yers per output (The DATA file must contain data for the selected year and the previous one (
+ In early releases, a longer period may be specified).) remember this 
+
+
+ onto the site  when we visit the site we notice its dynamic here is what it looks like when loaded (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\sample.txt)
+ (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\image1.png)
+ once the site is loaded we need to click on (The Statistics of Life Insurance Finance) (<div class="userBlk">
+						
+						
+						<style>
+	.active{
+		background: rgba(42,114,187,1);
+		color : #FFF;
+	}
+</style>
+<div class="">
+	<form method="POST" action="result.html" novalidate="novalidate">
+		<input type="hidden" name="random" value="2531703681818208746">
+		<div class="table hasRow">
+			<ul>
+				<li>
+					<div class="td txtL">
+						<div class="title">Search Type:</div>
+						<div class="content nowrap">
+							<a href="index.html?category=51" title="The key statistics of life insurance">The key statistics of life insurance</a><br>
+									<a href="index.html?category=52" title="The Statistics of Life Insurance Finance">The Statistics of Life Insurance Finance</a><br>
+									<a href="index.html?category=53" title="The Statistics of Life Insurance Business">The Statistics of Life Insurance Business</a><br>
+									<a href="index.html?category=54" title="The Statistics of Life Insurance Business (By Company)">The Statistics of Life Insurance Business (By Company)</a><br>
+									<a href="index.html?category=55" title="The Statistics of Life Insurance Finance (By Company)">The Statistics of Life Insurance Finance (By Company)</a><br>
+									<a href="index.html?category=56" title="Mortality Tables">Mortality Tables</a><br>
+									<a href="index.html?category=57" title=""></a><br>
+									<input type="hidden" name="category" id="category" value="0">
+						</div>
+					</div>
+				</li>			
+						
+</ul></div></form>	
+
+
+
+
+
+
+
+
+
+
+
+						
+															
+						</div>
+					</div>)
+
+when you search for it dynamicaly and click it  the page will load dynamicaly and you will notice an input be low the text 
+
+(<div class="userBlk">
+						
+						
+						<style>
+	.active{
+		background: rgba(42,114,187,1);
+		color : #FFF;
+	}
+</style>
+<div class="">
+	<form method="POST" action="result.html" novalidate="novalidate">
+		<input type="hidden" name="random" value="-3189478380543426278">
+		<div class="table hasRow">
+			<ul>
+				<li>
+					<div class="td txtL">
+						<div class="title">Search Type:</div>
+						<div class="content nowrap">
+							<a href="index.html?category=51" title="The key statistics of life insurance">The key statistics of life insurance</a><br>
+									<a href="index.html?category=52" title="The Statistics of Life Insurance Finance" class="active">The Statistics of Life Insurance Finance</a><br>
+									<a href="index.html?category=53" title="The Statistics of Life Insurance Business">The Statistics of Life Insurance Business</a><br>
+									<a href="index.html?category=54" title="The Statistics of Life Insurance Business (By Company)">The Statistics of Life Insurance Business (By Company)</a><br>
+									<a href="index.html?category=55" title="The Statistics of Life Insurance Finance (By Company)">The Statistics of Life Insurance Finance (By Company)</a><br>
+									<a href="index.html?category=56" title="Mortality Tables">Mortality Tables</a><br>
+									<a href="index.html?category=57" title=""></a><br>
+									<input type="hidden" name="category" id="category" value="52">
+						</div>
+					</div>
+				</li>			
+				<li>
+					<div class="td txtL">
+						<label class="title" for="input1">Year</label>
+						<div class="content nowrap">
+							<input type="text" maxlength="4" size="6" name="input1" id="input1" value="" title="(yyyy &gt;= 1996 or empty for all)">
+							<label>(yyyy &gt;= 1996 or empty for all)</label>
+						</div>
+					</div>
+				</li>
+				</ul>
+		</div>
+		<div class="btnBlk">
+			<button title="Reset" type="reset" class="btn btn-outline-primary">Reset</button>
+			<button title="Search" type="submit" class="btn btn-primary">Search</button>
+		</div>
+		</form>		
+</div>	
+
+
+
+
+
+
+
+
+
+
+
+						
+															
+						</div>)
+
+
+                        based on the last date on the master we are supposed to look for the next date lets say 2024()then click search(<button title="Search"
+                         type="submit" class="btn btn-primary">Search</button>)so the site will load if you get a page like this (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\image2.png)
+                         (<div class="centerCol">
+						<div class="div_c"><a accesskey="C" title=":::Main Content" href="#C" id="content">:::</a></div>
+						<!-- ========= Breadcrumb Area =========== -->
+						<div class="breadCrumbBlk">
+							
+							<ul>
+								<li><a href="/tii/english/index.html" title="Home">Home</a></li>
+								
+									
+								
+									
+										<li><a href="/tii/english/actuarial/" title="Statistics">Statistics</a>
+										
+								
+									
+										</li><li><a href="/tii/english/actuarial/ins3/" title="Life Ins.: Gen. Info">Life Ins.: Gen. Info</a>
+										
+								
+							</li></ul>
+						</div>
+						<div class="titleBlk">
+							<div class="title"><h2>Life Ins.: Gen. Info</h2></div>
+							<div class="infoBlk">
+								<div class="info">
+									<ul>
+										<li id="info_date"></li>
+									</ul>
+								</div>
+								<ul class="share">
+									<li class="print" id="_printBtn"><a href="javascript:goprint();" title="Print" accesskey="P">Print</a></li>
+									<li class="mail"><a href="mailto:?subject=Life Ins.: Gen. Info&amp;body=http://www.tii.org.tw/opencms/english/actuarial/ins3/result.html" title="Email">Email</a></li>
+								</ul>
+								<noscript class="noscript">We Are apologized that your browser does not support JavaScript. If some webpage functions are not working properly, please enable JavaScript in your browser.<br>
+									Please Press Ctrl + P to switch on the print function.</noscript>
+							</div>
+						</div>
+						<!-- ========= END ========= -->
+						<!-- ========= Content ========= -->
+						<div class="userBlk">
+						
+						
+						I/O Error: Connection reset by peer: socket write error
+
+
+
+
+
+
+
+
+
+
+
+						
+															
+						</div>
+					</div>) you will no data is available for that year  yet we will log data is not available then we click the back button in the browse put the next previous year  click the search wait for the site to 
+
+enter a previous year  in the input click search again like this time i just searched 2024 and we have data  (<div class="userBlk">
+						
+						
+						<h3>The Statistics of Life Insurance Finance</h3>
+	<div class="line"></div>
+						<div>
+							<p>Based upon the status of your privilege and access rights, you may be able to view the following information. Please select one of the following titles the click "View" to browse.</p>
+							<p>Note:</p>
+							<ul>
+								<li><span>1. </span>The summary is compiled to indicate a comprehensive trend and development of life insurance industry in the R.O.C. in recent years.</li>
+									</ul>
+							</div>
+						<div class="tiiBlk match">
+							<div class="title"><h3><span class="match">3</span>statistical records are available for your viewing.</h3></div>
+							<div class="box">
+								<div class="annexBlk download">
+									<ul>
+										<li><a href="http://www.tii.org.tw/report_test/2020/PDF2020_2024.pdf" title="Balance  Sheets  of  Life  Insurance  Industry  in  Taiwan  Area(2023-2024).pdf[Open another window]" target="_blank">Balance  Sheets  of  Life  Insurance  Industry  in  Taiwan  Area(2023-2024)</a></li><li><a href="http://www.tii.org.tw/report_test/2030/PDF2030_2024.pdf" title="Profit  and  Loss  Accounts  of  Life  Insurance  Industry  in  Taiwan  Area(2023-2024).pdf[Open another window]" target="_blank">Profit  and  Loss  Accounts  of  Life  Insurance  Industry  in  Taiwan  Area(2023-2024)</a></li><li><a href="http://www.tii.org.tw/report_test/2040/PDF2040_2024.pdf" title="Acquisitions  of  Investments  by  Life  Insurance  Industry  in  Taiwan  Area(2023-2024).pdf[Open another window]" target="_blank">Acquisitions  of  Investments  by  Life  Insurance  Industry  in  Taiwan  Area(2023-2024)</a></li></ul>
+								</div>
+							</div>
+						</div>				
+					<script type="text/javascript">
+					$(window).load(function() {
+						cutString();
+						var value = cleanXSS2(52);
+						if(value != null){
+							cleanXSS();
+						}
+						function cleanXSS(){
+							var lt = /</g, 
+								gt = />/g, 
+								ap = /'/g, 
+								ic = /"/g;
+							value = value.toString().replace(lt, "&lt;").replace(gt, "&gt;").replace(ap, "&#39;").replace(ic, "&#34;");
+							if(value.length < 2)
+								value = paddingLeft(value, 2);
+							//console.log("value="+value);
+							$("#category").val(value);
+						}
+						function cleanXSS2(value){
+							var lt = /</g, 
+								gt = />/g, 
+								ap = /'/g, 
+								ic = /"/g;
+							value = value.toString().replace(lt, "&lt;").replace(gt, "&gt;").replace(ap, "&#39;").replace(ic, "&#34;");
+							if(value.length < 2)
+								value = paddingLeft(value, 2);
+							return value;
+						}
+						function cutString(){
+							//console.log((52).toString().length);
+							if((52).toString().length>2)
+								$("#category").val("01");
+						}
+						
+						function paddingLeft(str,lenght){
+							//console.log("str="+str.length);
+							//console.log("lenght="+lenght);
+							if(str.length >= lenght)
+								return str;
+							else
+								return paddingLeft("0" +str,lenght);
+						}
+						
+						$(".download ul li a").each(function(){
+							var href = $(this).attr("href");
+							var ext = href.split(".");
+							if(ext.length >= 2){
+								ext = ext[ext.length - 1];
+								var fileTitle = $(this).text() + "." + ext +"[Open another window]";
+								$(this).attr("title",fileTitle);
+							}
+						});
+					});
+				</script>
+	
+
+
+
+
+
+
+
+
+
+
+						
+															
+						</div>)as you see you can see the difference of what has dataor not  now we need to click (Acquisitions of Investments by Life Insurance Industry in Taiwan Area)
+
+                        WE SEARCH FOR IT dynamicaly (<a href="http://www.tii.org.tw/report_test/2040/PDF2040_2024.pdf" title="Acquisitions  of  Investments  by  Life  Insurance  Industry  in  Taiwan  Area(2023-2024).pdf[Open another window]" target="_blank">Acquisitions  of  Investments  by  Life  Insurance  Industry  in  Taiwan  Area(2023-2024)</a>)
+                        we click on it dynamicaly it will open the pdf viewer on a new tab (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\image.png) find a way to trigere tha download of the pdf 
+save it in the downloads folder with time stamped subfolders for every run here is a sample of the pdf (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\PDF2040_2024.pdf) here is also pdfs for other years (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\pdf samples)
+
+as you can see we need need to analyze them to uderstand the structure of the pdfs i would sudges t using plumber and camelot  totry extracting the table on page one exactly (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\image3.png)
+you can see how the table we need is ok  
+we are inter ested in the Amount columne and the items column  we are going to map it approrpiately(D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\image5.png)
+like this we have don to the sample output (D:\Projects\SIMBA-RUNBOOKS\TLIAD_Runbook\Project_information\TLIAD_DATA_20230605 - Sheet1.csv) dynamicaly you can see this is 2024 data
+  as you see we will get th3 2024 data pick the prevous year from the master data then generate the output and updat the master with the new data  the output will be saved in the output folder with timestamped subfolders for every run  and a latest subfolder for the latest folder holding the latest files on every run 
+
+  test the extraction of the table you can add it to a csv first before parsing  se how accurate it is compare it with the screen shot   dont waste my tokens be effocient no hallucinations please be direct 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

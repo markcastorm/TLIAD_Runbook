@@ -1,0 +1,499 @@
+<html lang="en"><head>	
+			<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+			<title>Life Ins.: Gen. Info-Taiwan Insurance Institute</title>
+			<!-- ======== META TAGS ======== -->
+			<meta http-equiv="X-UA-Compatible" content="IE=edge">
+			<meta charset="utf-8">
+			<meta name="description" content="Taiwan Insurance Institute">
+			<meta name="keywords" content="Taiwan Insurance Institute">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			<link rel="shortcut icon" href="/tii/system/modules/com.thesys.project.tii.eng/resources/assets/img/favicon.ico">
+			<!-- ======== / META TAGS ======== -->
+			<script>
+				//console.log("host="+window.location.host);
+				if (window.location.protocol != "https:" && window.location.host == "www.tii.org.tw")
+					window.location.href = "https:" + window.location.href.substring(window.location.protocol.length);
+			</script>
+			<!-- ======== STYLESHEETS ======== -->
+			<link rel="stylesheet" href="/export/system/modules/com.thesys.project.tii/resources/css/owl.carousel.min.css" type="text/css">
+			<link rel="stylesheet" href="/export/system/modules/com.thesys.project.tii/resources/css/owl.theme.default.min.css" type="text/css">
+			<link rel="stylesheet" href="/export/system/modules/com.thesys.project.tii/resources/css/jquery.mCustomScrollbar.css" type="text/css">
+			<link rel="stylesheet" href="/export/system/modules/com.thesys.project.tii/resources/css/style.css" type="text/css">
+			<link rel="stylesheet" href="/export/system/modules/com.thesys.project.tii/resources/css/fileext.css" type="text/css">
+			<link rel="stylesheet" href="/export/system/modules/com.thesys.project.tii/resources/css/rico.css" type="text/css">
+			<noscript>
+				<link rel="stylesheet" href="/export/system/modules/com.thesys.project.tii/resources/assets/css/nojs.css" type="text/css">
+			</noscript>
+			<!-- ======== / STYLESHEETS ======== -->
+			<!-- ======== STANDARD SCRIPTS ======== -->
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/jquery.min.1.11.1.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/bootstrap.new.min.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/util.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/jquery.sticky.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/owl.carousel.min.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/fill.box.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/jquery.mCustomScrollbar.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/scrollbar.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/zdatepicker.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/twera.js"></script>
+			<script src="/tii/system/modules/com.thesys.project.tii/resources/js/main.js"></script>
+			<!-- ======== / STANDARD SCRIPTS ======== -->
+			<!-- DatePicker STYLES -->
+			<!-- BEGIN 表單驗證 -->
+			<script type="text/javascript" src="/tii/system/modules/com.thesys.opencms8.common/resources/js/jquery-validation/jquery.validate.min.js"></script>
+			<script type="text/javascript" src="/tii/system/modules/com.thesys.opencms8.common/resources/js/jquery-validation/messages_zh_TW.js"></script>
+			
+			<script type="text/javascript" src="/tii/system/modules/com.thesys.project.tii/resources/js/thesys.js"></script>
+		</head>
+		<body class="eng PC" data-new-gr-c-s-check-loaded="14.1284.0" data-gr-ext-installed="">
+			
+			<!-- ========= HEADER ========= -->
+			<!--/system/modules/com.thesys.project.tii.eng/elements/header.jsp-->
+			
+<!-- ========= HEADER ========= -->
+<header id="header" class="sticky">
+	<a href="#content" class="sr-only sr-only-focusable" title="Go To Content">Go To Content</a>
+	<div class="wrapper">
+		<div class="div_u"><a accesskey="U" href="#U" title="Top Navigation">:::</a></div>
+		<div class="logoBlk mb"><div class="h1"><a href="/tii/english/" title="Taiwan Insurance Institute">Taiwan Insurance Institute</a></div></div>
+		<div class="toggleBlk">
+			<a href="javascript:;" title="MENU">MENU
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</a>
+		</div>
+	</div>     
+	<div class="navOverlay"></div>
+	<nav>
+		<div class="wrapper">
+			<div class="pull-right">
+				<div class="vt">
+					<ul>
+						<li><a href="/tii/english/about/index.html" title="About TII"><i class="fa fa-trophy"></i> About TII</a></li>
+						<li><a href="/tii/english/sitemap/index.html" title="Sitemap"><i class="fa fa-sitemap"></i> Sitemap</a></li>
+						<li><a href="/tii/english/contact/" title="Contact Us"><i class="fa fa-envelope"></i> Contact Us</a></li>
+						<li><a href="/tii/index.html" title="中文"><i class="fa fa-dot-circle-o"></i> 中文</a></li>
+						<li><a href="/tii/english/Link/index.html" target="_blank" rel="noopener noreferrer" title="Links[Open another window]"><i class="fa fa-link"></i> Links</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="logoBlk"><h1><a href="/tii/english/index.html" title="Taiwan Insurance Institute">Taiwan Insurance Institute</a></h1></div>
+			<div class="navBlk">
+				
+				<ul>
+					
+						
+							<li class="hasub"><a href="/tii/english/bulletin/" title="Bulletin">Bulletin</a>
+								
+								
+									<ul>
+										
+											<li><a href="/tii/english/bulletin/news01/" title="Press Release">Press Release</a></li>
+										
+									</ul>
+								
+							<span class="arrow"></span></li>
+						
+					
+						
+							<li class="hasub"><a href="/tii/english/law/" title="Regulations">Regulations</a>
+								
+								
+									<ul>
+										
+											<li><a href="/tii/english/law/link1.html" title="TII Law Regulations">TII Law Regulations</a></li>
+										
+											<li><a href="/tii/english/law/link2.html" title="Cali Law Regulations">Cali Law Regulations</a></li>
+										
+									</ul>
+								
+							<span class="arrow"></span></li>
+						
+					
+						
+							<li><a href="/tii/english/CALI.html" title="CALI">CALI</a>
+								
+								
+							</li>
+						
+					
+						
+							<li class="hasub"><a href="/tii/english/research/" title="Seminars">Seminars</a>
+								
+								
+									<ul>
+										
+											<li><a href="/tii/english/research/researchT/" title="Training">Training</a></li>
+										
+											<li><a href="/tii/english/research/researchS/" title="Seminars">Seminars</a></li>
+										
+									</ul>
+								
+							<span class="arrow"></span></li>
+						
+					
+						
+							<li><a href="/tii/english/training/" title="Exam Services">Exam Services</a>
+								
+								
+							</li>
+						
+					
+						
+							<li><a href="/tii/english/publication/" title="Publication">Publication</a>
+								
+								
+							</li>
+						
+					
+						
+							<li class="hasub"><a href="/tii/english/actuarial/" title="Statistics">Statistics</a>
+								
+								
+									<ul>
+										
+											<li><a href="/tii/english/actuarial/ins1/" title="Non-Life Ins.: Gen. Info">Non-Life Ins.: Gen. Info</a></li>
+										
+											<li><a href="/tii/english/actuarial/ins3/" title="Life Ins.: Gen. Info">Life Ins.: Gen. Info</a></li>
+										
+											<li><a href="/tii/english/actuarial/ins4/" title="Life Ins.: Biz Info">Life Ins.: Biz Info</a></li>
+										
+									</ul>
+								
+							<span class="arrow"></span></li>
+						
+					
+						
+							<li class="hasub"><a href="/tii/english/rd/" title="R &amp; D">R &amp; D</a>
+								
+								
+									<ul>
+										
+											<li><a href="/tii/english/rd/research/" title="Research">Research</a></li>
+										
+											<li><a href="/tii/english/rd/marketReports/" title="Market Reports">Market Reports</a></li>
+										
+											<li><a href="/tii/english/rd/importantIndices/" title="Important Indices">Important Indices</a></li>
+										
+									</ul>
+								
+							<span class="arrow"></span></li>
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+				</ul>
+			</div>
+		</div>
+	</nav>
+</header>
+			<!-- ========= END ========= -->
+			<div class="mainImgBlk"></div>
+			<!-- ========= Content Page Area =========== -->
+			<main class="mainBlk">
+				<div class="wrapper">
+					
+					
+						
+					
+					
+
+<!-- ========= Side Navigation Area =========== -->
+<div class="leftCol">
+	<div class="mainSearchBlk">
+		<form role="search" name="form" method="get" action="/tii/english/search/index.html" novalidate="novalidate">
+			<label for="q" class="d-none">Search</label>
+			<div class="form-row">
+				<input type="hidden" name="random" value="-8700148838865998847">
+				<input type="text" name="q" placeholder="Please enter keywords..." title="Please enter keywords" class="from-txt" id="q">
+				<div class="btnBlk">
+					<button title="Search" aria-label="Search" class="btn btn-primary search" onclick="javascript:form.submit();" onkeypress="javascript:form.submit();">Search</button>
+				</div>
+			</div>
+		</form>
+	</div>
+	<div class="div_l"><a accesskey="L" title=":::Left content zone" href="#L">:::</a></div>
+	
+	
+		<aside class="leftNavBlk">
+				<ul class="nav"><li><a href="/tii/english/actuarial/ins1/" alt="Non-Life Ins.: Gen. Info" target="_self">Non-Life Ins.: Gen. Info</a></li><li class="active"><a href="/tii/english/actuarial/ins3/" alt="Life Ins.: Gen. Info" target="_self">Life Ins.: Gen. Info</a></li><li><a href="/tii/english/actuarial/ins4/" alt="Life Ins.: Biz Info" target="_self">Life Ins.: Biz Info</a></li>	</ul>
+
+			<!-- Sidebar Area -->
+		</aside>
+	
+	
+</div>
+					<div class="centerCol">
+						<div class="div_c"><a accesskey="C" title=":::Main Content" href="#C" id="content">:::</a></div>
+						<!-- ========= Breadcrumb Area =========== -->
+						<div class="breadCrumbBlk">
+							
+							<ul>
+								<li><a href="/tii/english/index.html" title="Home">Home</a></li>
+								
+									
+								
+									
+										<li><a href="/tii/english/actuarial/" title="Statistics">Statistics</a>
+										
+								
+									
+										</li><li><a href="/tii/english/actuarial/ins3/" title="Life Ins.: Gen. Info">Life Ins.: Gen. Info</a>
+										
+								
+							</li></ul>
+						</div>
+						<div class="titleBlk">
+							<div class="title"><h2>Life Ins.: Gen. Info</h2></div>
+							<div class="infoBlk">
+								<div class="info">
+									<ul>
+										<li id="info_date"></li>
+									</ul>
+								</div>
+								<ul class="share">
+									<li class="print" id="_printBtn"><a href="javascript:goprint();" title="Print" accesskey="P">Print</a></li>
+									<li class="mail"><a href="mailto:?subject=Life Ins.: Gen. Info&amp;body=http://www.tii.org.tw/opencms/english/actuarial/ins3/index.html" title="Email">Email</a></li>
+								</ul>
+								<noscript class="noscript">We Are apologized that your browser does not support JavaScript. If some webpage functions are not working properly, please enable JavaScript in your browser.<br>
+									Please Press Ctrl + P to switch on the print function.</noscript>
+							</div>
+						</div>
+						<!-- ========= END ========= -->
+						<!-- ========= Content ========= -->
+						<div class="userBlk">
+						
+						
+						<style>
+	.active{
+		background: rgba(42,114,187,1);
+		color : #FFF;
+	}
+</style>
+<div class="">
+	<form method="POST" action="result.html" novalidate="novalidate">
+		<input type="hidden" name="random" value="2531703681818208746">
+		<div class="table hasRow">
+			<ul>
+				<li>
+					<div class="td txtL">
+						<div class="title">Search Type:</div>
+						<div class="content nowrap">
+							<a href="index.html?category=51" title="The key statistics of life insurance">The key statistics of life insurance</a><br>
+									<a href="index.html?category=52" title="The Statistics of Life Insurance Finance">The Statistics of Life Insurance Finance</a><br>
+									<a href="index.html?category=53" title="The Statistics of Life Insurance Business">The Statistics of Life Insurance Business</a><br>
+									<a href="index.html?category=54" title="The Statistics of Life Insurance Business (By Company)">The Statistics of Life Insurance Business (By Company)</a><br>
+									<a href="index.html?category=55" title="The Statistics of Life Insurance Finance (By Company)">The Statistics of Life Insurance Finance (By Company)</a><br>
+									<a href="index.html?category=56" title="Mortality Tables">Mortality Tables</a><br>
+									<a href="index.html?category=57" title=""></a><br>
+									<input type="hidden" name="category" id="category" value="0">
+						</div>
+					</div>
+				</li>			
+						
+</ul></div></form>	
+
+
+
+
+
+
+
+
+
+
+
+						
+															
+						</div>
+					</div>
+					<!-- ========= END ========= -->
+					
+				</div>
+			</div></main>
+			<!-- ========= END ========= -->
+			<!-- =============== FOOTER ============ -->
+			
+
+
+
+
+
+
+
+<footer id="footer">
+	<div class="footerBlk">
+		<div class="wrapper">
+            <div class="div_b"><a accesskey="B" title=":::Copyright Information Zone" href="#B">:::</a></div>
+			
+			<ul>
+				
+					
+						<li><a href="/tii/english/bulletin/" title="Bulletin">Bulletin</a>
+							
+							
+								<ul>
+									
+										<li><a href="/tii/english/bulletin/news01/" title="Press Release">Press Release</a></li>
+									
+								</ul>
+							
+						</li>
+					
+				
+					
+						<li><a href="/tii/english/law/" title="Regulations">Regulations</a>
+							
+							
+								<ul>
+									
+										<li><a href="/tii/english/law/link1.html" title="TII Law Regulations">TII Law Regulations</a></li>
+									
+										<li><a href="/tii/english/law/link2.html" title="Cali Law Regulations">Cali Law Regulations</a></li>
+									
+								</ul>
+							
+						</li>
+					
+				
+					
+						<li><a href="/tii/english/CALI.html" title="CALI">CALI</a>
+							
+							
+						</li>
+					
+				
+					
+						<li><a href="/tii/english/research/" title="Seminars">Seminars</a>
+							
+							
+								<ul>
+									
+										<li><a href="/tii/english/research/researchT/" title="Training">Training</a></li>
+									
+										<li><a href="/tii/english/research/researchS/" title="Seminars">Seminars</a></li>
+									
+								</ul>
+							
+						</li>
+					
+				
+					
+						<li><a href="/tii/english/training/" title="Exam Services">Exam Services</a>
+							
+							
+						</li>
+					
+				
+					
+						<li><a href="/tii/english/publication/" title="Publication">Publication</a>
+							
+							
+						</li>
+					
+				
+					
+						<li><a href="/tii/english/actuarial/" title="Statistics">Statistics</a>
+							
+							
+								<ul>
+									
+										<li><a href="/tii/english/actuarial/ins1/" title="Non-Life Ins.: Gen. Info">Non-Life Ins.: Gen. Info</a></li>
+									
+										<li><a href="/tii/english/actuarial/ins3/" title="Life Ins.: Gen. Info">Life Ins.: Gen. Info</a></li>
+									
+										<li><a href="/tii/english/actuarial/ins4/" title="Life Ins.: Biz Info">Life Ins.: Biz Info</a></li>
+									
+								</ul>
+							
+						</li>
+					
+				
+					
+						<li><a href="/tii/english/rd/" title="R &amp; D">R &amp; D</a>
+							
+							
+								<ul>
+									
+										<li><a href="/tii/english/rd/research/" title="Research">Research</a></li>
+									
+										<li><a href="/tii/english/rd/marketReports/" title="Market Reports">Market Reports</a></li>
+									
+										<li><a href="/tii/english/rd/importantIndices/" title="Important Indices">Important Indices</a></li>
+									
+								</ul>
+							
+						</li>
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+			</ul>
+		</div>
+	</div>
+	<div class="copyRightBlk">
+        <div class="wrapper">
+            <div class="tb">
+                <div class="cell">
+                    <p>Copyright © Taiwan Insurance Institute. All Rights Reserved.</p>
+                    <p><span>Address：6th floor, No.3, Nan-Hai Road, Taipei 100, Taiwan</span></p>
+                    <p><span>Tel：886-2-2397-2227</span>&emsp;<span>E-mail：<a href="mailto:adm@tii.org.tw" title="E-mail">adm@tii.org.tw</a></span></p>
+                    <p><span>Latest Update：2026-04-17 09:14:04</span></p>
+                </div>
+                <div class="cell floatR">
+					<p><a href="/tii/english/privacy/" title="Privacy Policy">Privacy Policy</a></p>
+					<div class="aaplus">
+						<a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20240809151802" target="_blank" rel="noopener noreferrer" title="Web Accessibility Service[Open another window]">
+							<img src="/export/system/modules/com.thesys.project.tii/resources/images/AA2024.png" border="0" width="88" height="31" alt="conformance level AA">
+						</a>
+					</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="stickBlk">
+        <div class="blk"><a href="#" class="gotop" title="TOP"><span>TOP</span></a></div>
+    </div>
+</footer>
+			<!-- ========= END ========= -->
+		
+		<!-- ========= SIDE MENU ======= -->
+		<!-- ========= END ========= -->
+		<!-- ======== OTHER SCRIPTS ======== -->
+		
+		<script>
+			$(function(){
+				//無障礙調整紅色對比
+				$('[style*="#ff0000"]').css("color", "#D70000");
+				$('[style*="red"]').css("color", "#D70000");
+				$('[style*="#FF0000"]').css("color", "#D70000");
+				
+				var title = $(".title:first h2").text();
+				if(title.length > 0){
+					var pageTitle = $("title").text();
+					$("title").text(title + "-" + pageTitle);
+				}
+				
+				$('.modal').on('shown.bs.modal', function (e) {
+					$(".modal.show .close").focus();
+				});
+			});
+		</script>
+	<!-- datepicker -->
+	
+	
+
+</body><grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></html>
